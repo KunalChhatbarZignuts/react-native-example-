@@ -22,7 +22,7 @@ export default function TabLayout() {
       <View style={{ backgroundColor: Colors.red, flex: 1 }}>
         <Tabs
           screenOptions={{
-            headerShown: false,
+            headerShown: true,
             tabBarStyle: {
               height: 68,
               paddingBottom: 16,
